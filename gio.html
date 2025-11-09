@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Gio Besinan - Portfolio</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css">
+    <link rel="stylesheet" href="design-for.css">
+</head>
+<body>
+    <header class="header">
+        <a href="#" class="logo">
+            <span>GIOBESINAN</span>
+        </a>
+        
+        <i class="ri-menu-line" id="menu-icon"></i>
+        
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#project">Project</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        
+        <button id="theme-toggle" class="theme-toggle">
+            <i class="ri-sun-line"></i>
+        </button>
+    </header> 
+
+    <section class="home" id="home">
+        <div class="home-content">
+            <h1>Hi I'm <span>Gio</span> Besinan</h1>
+            <h3>This is my personal website</h3>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="about-img">
+            <img src="download.png" alt="Profile Picture">
+        </div>
+        <div class="about-content">
+            <h2>About <span>Me</span></h2>
+            <p>I'm Gio, an aspiring IT student passionate about web design, programming, and technology. This website is a space where I showcase my projects, skills, and experiences as I continue learning and growing in the world of IT. Feel free to explore and get to know more about what I do!</p>
+        </div>
+    </section>
+
+    <section class="skills" id="skills">
+        <div class="skills-container">
+            <h2 class="section-title">My Skills</h2>
+            <div class="skills-grid">
+                <div class="skill">
+                    <div class="skill-info"><span>Networking</span><strong>85%</strong></div>
+                    <div class="skill-bar"><span data-value="85"></span></div>
+                </div>
+
+                <div class="skill">
+                    <div class="skill-info"><span>Computer Technician</span><strong>80%</strong></div>
+                    <div class="skill-bar"><span data-value="80"></span></div>
+                </div>
+
+                <div class="skill">
+                    <div class="skill-info"><span>Data Backup</span><strong>90%</strong></div>
+                    <div class="skill-bar"><span data-value="90"></span></div>
+                </div>
+
+                <div class="skill">
+                    <div class="skill-info"><span>OS Installation & Configuration</span><strong>90%</strong></div>
+                    <div class="skill-bar"><span data-value="90"></span></div>
+                </div>    
+
+                <div class="skill">
+                    <div class="skill-info"><span>Programming</span><strong>10%</strong></div>
+                    <div class="skill-bar"><span data-value="10"></span></div>
+                </div>
+
+                <div class="skill">
+                    <div class="skill-info"><span>Java</span><strong>15%</strong></div>
+                    <div class="skill-bar"><span data-value="15"></span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+<section class="project" id="project">
+  <h2 class="heading">Projects</h2>
+  <div class="projects-box">
+
+    <div class="project-card">
+      <img src="coming soon.jpg" alt="">
+      <h3>Project 1</h3>
+      <p>Coming Soon.</p>
+      <a href="#" class="btn">Review Project</a>
+    </div>
+
+    <div class="project-card">
+      <img src="coming soon.jpg" alt="">
+      <h3>Project 2</h3>
+      <p>Coming Soon.</p>
+      <a href="#" class="btn">Review Project</a>
+    </div>
+
+    <div class="project-card">
+      <img src="coming soon.jpg" alt="">
+      <h3>Project 3</h3>
+      <p>Coming Soon.</p>
+      <a href="#" class="btn">Review Project</a>
+    </div>
+
+    <div class="project-card">
+      <img src="coming soon.jpg" alt="">
+      <h3>Project 4</h3>
+      <p>Coming Soon.</p>
+      <a href="#" class="btn">Review Project</a>
+    </div>
+    </div>
+
+  
+</section>
+
+<section class="contact" id="contact">
+    <h2 class="heading">Contact <span>Me</span></h2>
+    <div class="contact-box">
+        <form id="contact-form" class="contact-form">
+            <div class="form-left">
+                <input type="text" id="name" name="user_name" placeholder="Full Name" required>
+                <input type="email" id="email" name="user_email" placeholder="Email" required>
+                <input type="text" id="phone" name="user_phone" placeholder="Phone Number">
+                <input type="text" id="subject" name="subject" placeholder="Subject">
+            </div>
+            <div class="form-right">
+                <textarea id="message" name="message" placeholder="Your Message" rows="8" required></textarea>
+                <button type="submit" class="send-btn">Send Message</button>
+            </div>
+        </form>
+    </div>
+    
+    <div class="social-icons">
+        <a href="https://github.com/Gio-072006"><i class="ri-github-fill"></i></a>
+        <a href="https://www.instagram.com/gio.besinan/"><i class="ri-instagram-fill"></i></a>
+        <a href="https://x.com/BesinanGio"><i class="ri-twitter-fill"></i></a>
+        <a href="https://www.facebook.com/giobesinan07"><i class="ri-facebook-fill"></i></a>
+
+    </div>
+</section>
+<footer>
+    <div class="footer-content">
+        <div class="footer-links">
+            <a href="#">FAQ</a>
+            <a href="#">Services</a>
+            <a href="#">About Me</a>
+            <a href="#">Projects</a>
+            <a href="#">Contact</a>
+        </div>
+        <p class="copyright">© Gio Besinan | All Rights Reserved</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+<script src="HAs.js"></script>
+
+</body>
+</html>
